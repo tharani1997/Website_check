@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | MTHInfo</title>
+
+  <style>
+    :root {
+      --navy: #1f426b;
+      --blue: #2a5e91;
+      --orange: #f28c32;
+      --coral: #f04b3a;
+      --text: #333;
+      --muted: #707070;
+      --border: #d6d6d6;
+      --light: #f6f6f6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: #fff;
+    }
+
+    /* Hero banner */
+    .contact-hero {
+      min-height: 240px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(31, 28, 48, 0.78), rgba(31, 28, 48, 0.58)),
+        url("Images/mth-individual-logo-concepts-1.jpg") center 45% / cover no-repeat;
+    }
+
+    .hero-inner,
+    .contact-content,
+    .offices {
+      width: min(1100px, 90%);
+      margin: 0 auto;
+    }
+
+    .contact-hero h1 {
+      margin: 0 0 18px;
+      color: var(--coral);
+      font-size: clamp(30px, 4vw, 42px);
+    }
+
+    .hero-button {
+      display: inline-block;
+      padding: 9px 18px;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .hero-button:hover {
+      background: var(--coral);
+      border-color: var(--coral);
+    }
+
+    /* Main contact area */
+    .contact-content {
+      display: grid;
+      grid-template-columns: minmax(300px, 1fr) minmax(300px, 1fr);
+      gap: 38px;
+      padding: 28px 0 48px;
+    }
+
+    .inquiry-form,
+    .contact-details {
+      min-width: 0;
+    }
+
+    .form-heading {
+      width: 100%;
+      margin-bottom: 16px;
+      padding: 10px 12px;
+      border: 0;
+      border-left: 2px solid var(--coral);
+      background: transparent;
+      color: var(--text);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .form-grid input,
+    .form-grid select,
+    .form-grid textarea {
+      width: 100%;
+      min-height: 39px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 0;
+      background: #fff;
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+    }
+
+    .form-grid input:focus,
+    .form-grid select:focus,
+    .form-grid textarea:focus {
+      outline: 2px solid rgba(42, 94, 145, 0.2);
+      border-color: var(--blue);
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-grid textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin: 13px 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .check-row input {
+      margin-top: 2px;
+      accent-color: var(--coral);
+    }
+
+    .submit-button {
+      padding: 11px 22px;
+      border: 0;
+      background: var(--coral);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .submit-button:hover {
+      background: #d83d30;
+    }
+
+    /* Contact information */
+    .contact-details h2 {
+      margin: 0 0 4px;
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    .contact-details .city {
+      margin: 0 0 20px;
+      color: var(--coral);
+      font-size: 14px;
+    }
+
+    .company-name {
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .address,
+    .contact-line {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .contact-line a,
+    .contact-item a {
+      color: var(--coral);
+      text-decoration: none;
+    }
+
+    .contact-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px 14px;
+      margin-top: 28px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 13px;
+    }
+
+    .contact-icon {
+      color: var(--coral);
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .contact-item strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--coral);
+      font-weight: 400;
+    }
+
+    .contact-item small {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    /* Regional office section */
+    .offices {
+      padding: 0 0 45px;
+    }
+
+    .region-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .region-tab {
+      padding: 12px 0;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      background: none;
+      color: var(--text);
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .region-tab.active {
+      border-bottom-color: var(--coral);
+      color: var(--coral);
+    }
+
+    .office-panel {
+      display: none;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      padding-top: 20px;
+    }
+
+    .office-panel.active {
+      display: grid;
+    }
+
+    .office-card h3 {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+
+    .office-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .office-card .pin {
+      color: var(--coral);
+      margin-right: 6px;
+    }
+
+    @media (max-width: 760px) {
+      .contact-content {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+
+      .office-panel {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .contact-links {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .contact-hero {
+        min-height: 200px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .full-width {
+        grid-column: auto;
+      }
+
+      .contact-links {
+        grid-template-columns: 1fr;
+      }
+
+      .region-tabs {
+        gap: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="contact-hero">
+    <div class="hero-inner">
+      <h1>Contact Us</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-content" id="contact-form">
+
+      <form class="inquiry-form" action="#" method="post">
+        <label class="form-heading" for="inquiry-type">I am a Business</label>
+        <select class="form-heading" id="inquiry-type" name="inquiryType">
+          <option>Business inquiry</option>
+          <option>Existing customer</option>
+          <option>Job applicant</option>
+          <option>Other</option>
+        </select>
+
+        <div class="form-grid">
+          <input type="text" name="firstName" placeholder="First Name*" required>
+          <input type="text" name="lastName" placeholder="Last Name*" required>
+
+          <input class="full-width" type="email" name="email"
+                 placeholder="Email*" required>
+
+          <input type="text" name="company" placeholder="Company Name">
+          <input type="tel" name="phone" placeholder="Phone">
+
+          <input type="text" name="jobTitle" placeholder="Job Title">
+          <select name="service" required>
+            <option value="">Select a service*</option>
+            <option>Custom software development</option>
+            <option>Application development</option>
+            <option>Zoho solutions</option>
+            <option>IT services</option>
+            <option>Other</option>
+          </select>
+
+          <textarea class="full-width" name="message"
+                    placeholder="Tell us what you are looking for*" required></textarea>
+        </div>
+
+
+        <label class="check-row">
+          <input type="checkbox" name="privacyConsent" required>
+          <span>I agree that MTHInfo may use my information to respond to my inquiry.</span>
+        </label>
+
+        <button class="submit-button" type="submit">SUBMIT</button>
+      </form>
+
+      <section class="contact-details" aria-labelledby="headquarters-title">
+        <h2 id="headquarters-title">Corporate Headquarters</h2>
+        <p class="city">Bangalore, India</p>
+
+        <div class="company-name">MTHInfo</div>
+        <p class="address">
+          XYZ<br>
+          Bangalore, Karnataka 560071<br>
+          India
+        </p>
+        <p class="contact-line">
+          Tel: <a href="tel:+10000000000">+1 000 000 0000</a>
+          &nbsp; Email: <a href="mailto:info@mthinfo.com">info@mthinfo.com</a>
+        </p>
+
+        <div class="contact-links">
+          
+
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div>
+              <strong>General Inquiries</strong>
+              <small><a href="mailto:info@mthinfo.com">info@mthinfo.com</a></small>
+            </div>
+          </div>
+
+         
+
+          <div class="contact-item">
+            <span class="contact-icon">✓</span>
+            <div>
+              <strong>Support</strong>
+              <small><a href="mailto:support@mthinfo.com">support@mthinfo.com</a></small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="offices" aria-label="Office locations">
+      <div class="region-tabs" role="tablist" aria-label="Regions">
+        <button class="region-tab active" type="button" role="tab"
+                aria-selected="true" data-region="india">India</button>
+    
+      </div>
+
+      <div class="office-panel active" id="india" role="tabpanel">
+        <article class="office-card">
+          <h3>Office</h3>
+          <p><span class="pin">●</span><strong>MTHInfo</strong><br>
+            bangalore, Karnataka 560071<br>
+          </p>
+        </article>
+        
+      </div>
+
+    
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll(".region-tab");
+    const panels = document.querySelectorAll(".office-panel");
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        tabs.forEach((item) => {
+          item.classList.remove("active");
+          item.setAttribute("aria-selected", "false");
+        });
+
+        panels.forEach((panel) => panel.classList.remove("active"));
+
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        document.getElementById(tab.dataset.region).classList.add("active");
+      });
+    });
+  </script>
+
+</body>
+</html>

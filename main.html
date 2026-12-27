@@ -1,0 +1,1102 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manipal InfoTech | Business Automation & Data Solutions</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2b6cb0;
+            --accent: #ed8936;
+            --text: #2d3748;
+            --light: #f7fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        /* Layout Containers */
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            min-height: 44px;
+            min-width: 44px;
+            transition: background 0.3s ease;
+        }
+
+        /* Problem Section */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            height: 100%;
+        }
+
+        .card h3 {
+            color: var(--secondary);
+            margin-top: 0;
+        }
+
+        /* Features/Solution */
+        .solution-highlight {
+            background: #edf2f7;
+        }
+
+        /* Table Wrapper for Mobile */
+        .table-container {
+            overflow-x: auto;
+            margin: 2rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+        }
+
+        th, td {
+            text-align: left;
+            padding: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive Adjustments */
+        @media (min-width: 768px) {
+            .hero {
+                padding: 6rem 0;
+                text-align: left;
+            }
+            .hero .container {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .hero-content {
+                max-width: 60%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">Manipal <span>InfoTech</span></a>
+                <nav>
+                    <a href="#solutions" style="margin-left: 1rem; text-decoration: none; color: var(--text);">Solutions</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Stop Struggling with Scattered Data.</h1>
+                <p>We help growing businesses eliminate manual workflows and disconnected systems with smart automation and centralized visibility.</p>
+                <a href="#contact" class="btn">Optimize Your Workflow</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="challenges">
+        <div class="container">
+            <div class="section-title">
+                <h2>Is Your Business Outgrowing Its Processes?</h2>
+                <p>Decision makers at growing companies often face these core hurdles:</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Manual Overload</h3>
+                    <p>Too many hours wasted on repetitive tasks that could be automated, leading to human error and employee burnout.</p>
+                </div>
+                <div class="card">
+                    <h3>Data Silos</h3>
+                    <p>Information is scattered across spreadsheets and disconnected apps, making it impossible to see the "big picture."</p>
+                </div>
+                <div class="card">
+                    <h3>Blind Decision Making</h3>
+                    <p>Without real-time visibility into day-to-day operations, you're leading based on guesswork rather than facts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section solution-highlight" id="solutions">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Manipal InfoTech Solution</h2>
+                <p>We bridge the gap between Manipal Trade House operations and modern technology.</p>
+            </div>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>The Old Way</th>
+                            <th>With Manipal InfoTech</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Data Tracking</strong></td>
+                            <td>Manual entry in multiple sheets</td>
+                            <td>Centralized, real-time dashboard</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Process Speed</strong></td>
+                            <td>Disconnected approval chains</td>
+                            <td>Automated triggers and notifications</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Visibility</strong></td>
+                            <td>End-of-month delayed reports</td>
+                            <td>Instant operational insights</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="container" style="text-align: center;">
+            <h2>Ready to Automate?</h2>
+            <p>Let's turn your disconnected systems into a unified growth engine.</p>
+            <br>
+            <a href="mailto:info@manipalinfotech.com" class="btn">Get a Solution Blueprint</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4 style="margin-top:0">Manipal Trade House</h4>
+                    <p style="font-size: 0.875rem; opacity: 0.8;">The foundation of reliable trade and logistics.</p>
+                </div>
+                <div>
+                    <h4 style="margin-top:0">Manipal InfoTech</h4>
+                    <p style="font-size: 0.875rem; opacity: 0.8;">Empowering businesses through automation and data integrity.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Manipal Trade House & InfoTech. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore technology and IT solutions from Manipal InfoTech.">
+  <title>Manipal InfoTech | Technology Solutions</title>
+
+  <style>
+    :root {
+      --color-ink: #15233b;
+      --color-muted: #5c687b;
+      --color-primary: #175cd3;
+      --color-primary-dark: #1246a5;
+      --color-surface: #ffffff;
+      --color-soft: #f4f7fb;
+      --color-border: #dfe6ef;
+      --color-accent: #eaf2ff;
+      --shadow-card: 0 12px 32px rgb(21 35 59 / 8%);
+      --radius-card: 18px;
+      --content-width: 1160px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--color-ink);
+      background: var(--color-surface);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(var(--content-width), calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      z-index: 1000;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.7rem 1rem;
+      color: #fff;
+      background: var(--color-ink);
+      border-radius: 8px;
+      transform: translateY(-150%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    :focus-visible {
+      outline: 3px solid #ffbf47;
+      outline-offset: 3px;
+    }
+
+    /* Header and navigation */
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      background: rgb(255 255 255 / 96%);
+      border-bottom: 1px solid var(--color-border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-wrap {
+      display: flex;
+      min-height: 72px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      color: var(--color-ink);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--color-primary);
+    }
+
+    .site-nav ul {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-nav a {
+      color: var(--color-muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover {
+      color: var(--color-primary);
+    }
+
+    .nav-cta,
+    .button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1.1rem;
+      color: #fff;
+      background: var(--color-primary);
+      border: 0;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .nav-cta:hover,
+    .button:hover {
+      color: #fff;
+      background: var(--color-primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .button.button-secondary {
+      color: var(--color-primary);
+      background: #fff;
+      border: 1px solid var(--color-border);
+    }
+
+    .button.button-secondary:hover {
+      color: var(--color-primary-dark);
+      background: var(--color-accent);
+    }
+
+    /* Hero */
+    .hero {
+      padding: clamp(3rem, 7vw, 6rem) 0;
+      background:
+        radial-gradient(circle at 85% 15%, #eaf2ff 0, transparent 28rem),
+        var(--color-soft);
+    }
+
+    .hero-grid {
+      display: grid;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.8rem;
+      color: var(--color-primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(2.3rem, 6vw, 4.4rem);
+      letter-spacing: -0.055em;
+      line-height: 1.08;
+    }
+
+    .hero-copy {
+      max-width: 600px;
+      margin: 1.2rem 0 1.6rem;
+      color: var(--color-muted);
+      font-size: 1.1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    /* Carousel */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+  aspect-ratio: 4 / 3;
+  background: #dce6f5;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.carousel-viewport {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  transition: transform 450ms ease;
+}
+
+.carousel-slide {
+  position: relative;
+  display: block;
+  flex: 0 0 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 3rem 1.25rem 1.25rem;
+  color: #fff;
+  background: linear-gradient(transparent, rgb(0 0 0 / 72%));
+}
+
+.carousel-caption h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.carousel-caption p {
+  margin: 0.25rem 0 0;
+  color: rgb(255 255 255 / 88%);
+  font-size: 0.95rem;
+}
+
+.carousel-controls {
+  position: absolute;
+  z-index: 2;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.carousel-button,
+.carousel-dot {
+  display: inline-grid;
+  min-width: 42px;
+  min-height: 42px;
+  place-items: center;
+  color: #fff;
+  background: rgb(21 35 59 / 75%);
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel-button:hover,
+.carousel-dot:hover {
+  background: var(--color-primary);
+}
+
+.carousel-button {
+  font-size: 1.15rem;
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  background: rgb(21 35 59 / 55%);
+  border-radius: 999px;
+}
+
+.carousel-dot {
+  min-width: 12px;
+  min-height: 12px;
+  padding: 0;
+  background: #fff;
+  border: 0;
+}
+
+.carousel-dot[aria-current="true"] {
+  background: #80b5ff;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+    /* Shared section styles */
+    .section {
+      padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin: 0 auto 2.25rem;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+    }
+
+    .section-heading p {
+      margin: 0.8rem 0 0;
+      color: var(--color-muted);
+    }
+
+    /* Problem-solving cards */
+    .problem-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .problem-card {
+      padding: 1.4rem;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    .problem-icon {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      place-items: center;
+      color: var(--color-primary);
+      background: var(--color-accent);
+      border-radius: 14px;
+      font-size: 1.3rem;
+      font-weight: 800;
+    }
+
+    .problem-card h3 {
+      margin: 1rem 0 0.45rem;
+      font-size: 1.2rem;
+    }
+
+    .problem-card p {
+      margin: 0;
+      color: var(--color-muted);
+    }
+
+    /* Comparison section */
+    .comparison-section {
+      background: var(--color-soft);
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+      background: #fff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    .comparison-table {
+      width: 100%;
+      min-width: 620px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1rem 1.2rem;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .comparison-table thead th {
+      color: var(--color-ink);
+      background: var(--color-accent);
+      font-size: 0.95rem;
+    }
+
+    .comparison-table tbody th {
+      font-weight: 700;
+    }
+
+    .comparison-table td {
+      color: var(--color-muted);
+    }
+
+    .comparison-table tr:last-child th,
+    .comparison-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .check {
+      color: #16794b;
+      font-weight: 800;
+    }
+
+    /* Contact callout and footer */
+    .contact-callout {
+      padding: 2rem;
+      color: #fff;
+      background: var(--color-ink);
+      border-radius: var(--radius-card);
+      text-align: center;
+    }
+
+    .contact-callout h2 {
+      margin: 0;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+    }
+
+    .contact-callout p {
+      max-width: 620px;
+      margin: 0.7rem auto 1.3rem;
+      color: rgb(255 255 255 / 78%);
+    }
+
+    .contact-callout .button {
+      color: var(--color-ink);
+      background: #fff;
+    }
+
+    .contact-callout .button:hover {
+      background: #eaf2ff;
+    }
+
+    .site-footer {
+      padding: 1.5rem 0;
+      color: var(--color-muted);
+      border-top: 1px solid var(--color-border);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    /* Responsive adjustments */
+    @media (min-width: 700px) {
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .problem-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .carousel {
+        min-height: 390px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .nav-wrap {
+        min-height: 64px;
+        flex-wrap: wrap;
+        padding-block: 0.7rem;
+      }
+
+      .site-nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+      }
+
+      .site-nav ul {
+        justify-content: space-between;
+        gap: 1rem;
+        padding-bottom: 0.15rem;
+      }
+
+      .site-nav a {
+        white-space: nowrap;
+        font-size: 0.88rem;
+      }
+
+      .nav-cta {
+        min-height: 40px;
+        padding: 0.55rem 0.8rem;
+        font-size: 0.9rem;
+      }
+
+      .carousel {
+        min-height: 250px;
+      }
+
+      .carousel-caption {
+        padding-right: 1rem;
+        padding-bottom: 4.2rem;
+      }
+
+      .carousel-controls {
+        right: 0.75rem;
+        bottom: 0.65rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Manipal InfoTech home">
+        Manipal <span>InfoTech</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#comparison">Why us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Technology for what’s next</p>
+          <h1 id="hero-title">Smarter technology. Better business.</h1>
+          <p class="hero-copy">
+            Manipal InfoTech helps organizations simplify their technology,
+            improve everyday operations, and move forward with confidence.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#solutions">Explore solutions</a>
+            <a class="button button-secondary" href="#contact">Talk to our team</a>
+          </div>
+        </div>
+
+        <div
+          class="carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Featured technology solutions"
+        >
+          <div class="carousel-viewport" aria-live="polite">
+            <figure class="carousel-slide is-active" role="group"
+                    aria-roledescription="slide" aria-label="1 of 3">
+              <img src="images/slide-1.jpg" alt="Team collaborating around a laptop">
+              <figcaption class="carousel-caption">
+                <h2>Connected operations</h2>
+                <p>Bring teams, tools, and workflows together.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" role="group"
+                    aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+              <img src="images/slide-2.jpg" alt="Modern digital workspace">
+              <figcaption class="carousel-caption">
+                <h2>Digital experiences</h2>
+                <p>Create simpler, more useful experiences for customers.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide" role="group"
+                    aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+              <img src="images/slide-3.jpg" alt="Technology professional working with data">
+              <figcaption class="carousel-caption">
+                <h2>Technology that scales</h2>
+                <p>Build a foundation that can adapt as your needs grow.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-controls" aria-label="Carousel controls">
+            <button class="carousel-button" type="button" data-direction="-1"
+                    aria-label="Previous slide">
+              <span aria-hidden="true">‹</span>
+            </button>
+
+            <div class="carousel-dots" aria-label="Choose a slide">
+              <button class="carousel-dot" type="button" data-slide="0"
+                      aria-label="Go to slide 1" aria-current="true"></button>
+              <button class="carousel-dot" type="button" data-slide="1"
+                      aria-label="Go to slide 2" aria-current="false"></button>
+              <button class="carousel-dot" type="button" data-slide="2"
+                      aria-label="Go to slide 3" aria-current="false"></button>
+            </div>
+
+            <button class="carousel-button" type="button" data-direction="1"
+                    aria-label="Next slide">
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solutions" aria-labelledby="solutions-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What we help solve</p>
+          <h2 id="solutions-title">Make technology work better for your business</h2>
+          <p>
+            Practical support for common challenges teams face as they grow
+            and adapt.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card">
+            <div class="problem-icon" aria-hidden="true">01</div>
+            <h3>Disconnected systems</h3>
+            <p>Connect the tools and processes your teams rely on every day.</p>
+          </article>
+
+          <article class="problem-card">
+            <div class="problem-icon" aria-hidden="true">02</div>
+            <h3>Time-consuming work</h3>
+            <p>Find opportunities to simplify repetitive tasks and workflows.</p>
+          </article>
+
+          <article class="problem-card">
+            <div class="problem-icon" aria-hidden="true">03</div>
+            <h3>Changing business needs</h3>
+            <p>Plan technology that can adjust as your organization evolves.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section comparison-section" id="comparison"
+             aria-labelledby="comparison-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A thoughtful approach</p>
+          <h2 id="comparison-title">Support for every step forward</h2>
+          <p>
+            A clear, collaborative approach helps your team move from needs
+            and priorities to practical next steps.
+          </p>
+        </div>
+
+        <div class="table-scroll" tabindex="0"
+             aria-label="Scrollable comparison table">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col">Area</th>
+                <th scope="col">What you need</th>
+                <th scope="col">How we help</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Planning</th>
+                <td>A clear view of priorities</td>
+                <td><span class="check">✓</span> Align technology with your goals</td>
+              </tr>
+              <tr>
+                <th scope="row">Implementation</th>
+                <td>A manageable path to change</td>
+                <td><span class="check">✓</span> Coordinate practical next steps</td>
+              </tr>
+              <tr>
+                <th scope="row">Ongoing improvement</th>
+                <td>Room to adapt and grow</td>
+                <td><span class="check">✓</span> Review needs as they evolve</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-callout">
+          <h2 id="contact-title">Let’s talk about what your team needs</h2>
+          <p>
+            Get in touch to discuss your goals and explore possible next steps.
+          </p>
+          <a class="button" href="mailto:info@example.com">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Manipal InfoTech</p>
+      <p>Technology solutions for business.</p>
+    </div>
+  </footer>
+
+  <script>
+    const carousel = document.querySelector(".carousel");
+const viewport = carousel.querySelector(".carousel-viewport");
+const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+const directionButtons = carousel.querySelectorAll("[data-direction]");
+let currentSlide = 0;
+
+function showSlide(index) {
+  currentSlide = (index + slides.length) % slides.length;
+  viewport.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+  slides.forEach((slide, slideIndex) => {
+    slide.setAttribute("aria-hidden", String(slideIndex !== currentSlide));
+  });
+
+  dots.forEach((dot, dotIndex) => {
+    dot.setAttribute("aria-current", String(dotIndex === currentSlide));
+  });
+}
+
+directionButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    showSlide(currentSlide + Number(button.dataset.direction));
+  });
+});
+
+dots.forEach((dot) => {
+  dot.addEventListener("click", () => {
+    showSlide(Number(dot.dataset.slide));
+  });
+});
+
+document.getElementById("current-year").textContent =
+  new Date().getFullYear();
+
+  </script>
+</body>
+</html>
