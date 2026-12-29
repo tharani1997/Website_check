@@ -17,6 +17,26 @@
       --light: #f6f6f6;
     }
 
+
+    .back-link {
+  position: absolute;
+  top: 20px;
+  left: 5%;
+  z-index: 1;
+  display: inline-block;
+  padding: 9px 16px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.back-link:hover {
+  background: var(--coral);
+  border-color: var(--coral);
+}
+
     * {
       box-sizing: border-box;
     }
@@ -320,6 +340,10 @@
   <header class="contact-hero">
     <div class="hero-inner">
       <h1>Contact Us</h1>
+      <a class="back-link" href="index.html" aria-label="Back to website home">
+  ← 
+</a>
+
     </div>
   </header>
 
