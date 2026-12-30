@@ -290,20 +290,34 @@
       background: var(--light);
     }
 
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      max-width: 1180px;
-      margin: 0 auto;
-    }
+   .service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
     .service-card {
       padding: 30px;
       border-radius: 8px;
       background: var(--white);
       box-shadow: 0 5px 22px rgba(31, 66, 107, 0.08);
+
     }
+
+    @media (min-width: 801px) {
+  .service-card:last-child {
+    grid-column: 2;
+  }
+}
+
+
 
     .service-card h3 {
       margin: 0 0 12px;
@@ -629,10 +643,10 @@
       <div class="section-heading">
         <h2>Our Services</h2>
         <p>
-        Techmanipal is a service-based technology company.<p>
-        We work with businesses to understand their needs and provide data analysis,
-        software, app, Zoho, and IT solutions to address their challenges.
-        </p>
+  Techmanipal is a service-based technology company. We work with businesses
+  to understand their needs and provide data analysis, software, app, Zoho,
+  and IT solutions to address their challenges.
+</p>
 
         </p>
       </div>
@@ -651,18 +665,7 @@
             <li>Ongoing enhancements and support</li>
           </ul>
         </article>
-        <article class="hero-slide" aria-hidden="true">
-          
-  <div class="hero-content">
-    <h4>Turn data into useful insight</h4>
-    <h2>Make clearer decisions with data analysis.</h2>
-    <p>
-      We help organize and analyze business data, uncover useful patterns,
-      and present findings in clear reports and dashboards.
-    </p>
-    <a class="hero-button" href="#data-analysis">Explore Data Analysis</a>
-  </div>
-</article>
+       
 
 <article class="service-card" id="data-analysis">
   <h3>Data Analysis Solutions</h3>
@@ -767,7 +770,7 @@
           Get in touch with our team.
         </p>
       </div>
-      <a class="contact-button" href="mailto:info@example.com">Contact Us</a>
+      <a class="contact-button" href="mailto:info@techmanipal.com">Contact Us</a>
     </section>
   </main>
 
